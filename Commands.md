@@ -1,6 +1,6 @@
 # Welcome to Commands
 Here is a list in alphabetical order of all commands currently on the Robot:
-1. All Pistons Off
+## All Pistons Off
 2. Arcade Drive
 3. Arcade Drive Backwards
 4. Back Piston Toggle
